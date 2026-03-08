@@ -53,10 +53,12 @@ func fibonacciExample() {
 	}
 }
 
-func main() {
-	// 闭包的基本概念演示
-	closureExample()
-
-	// 斐波那契数列闭包演示
-	fibonacciExample()
-}
+//func main() {
+//	// 闭包的基本概念演示
+//	closureExample()
+//
+//	// 斐波那契数列闭包演示
+//	fibonacciExample()
+//
+//	Gonillinterface()
+//}
